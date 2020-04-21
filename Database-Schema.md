@@ -1,6 +1,6 @@
 Welcome to the Yelp- wiki!
 
-## Users
+## users
 | Column Name      | DataType      |Info   |
 | -------------    |:-------------:| -----:|
 | id               | Integer       | Not null, Primary Key |
@@ -13,7 +13,7 @@ Welcome to the Yelp- wiki!
 | created_at       | String        | Not null |
 | updated_at       | String        | Not null |
 
-1. Users will have many reviews
+1. users will have many reviews
 
 ## Reviews
 | Column Name      | DataType      |Info   |
@@ -26,10 +26,10 @@ Welcome to the Yelp- wiki!
 | created_at       | String        | Not null |
 | updated_at       | String        | Not null |
 
-1. Belongs_to a User
-2. Belongs_to a Business
+1. Belongs_to a user
+2. Belongs_to a business
 
-## Businesses
+## businesses
 
 | Column Name      | DataType      |Info      |
 | -------------    |:-------------:| -----:   |
@@ -43,9 +43,9 @@ Welcome to the Yelp- wiki!
 | website          | String        | Not null |
 | price_range      | String        | Not null |
 
-1. Businesses will have many reviews
+1. businesses will have many reviews
 
-## Categories
+## categories
 
 | Column Name      | DataType      |Info      |
 | -------------    |:-------------:| -----:   |
