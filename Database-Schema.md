@@ -15,7 +15,7 @@ Welcome to the Yelp- wiki!
 
 1. users will have many reviews
 
-## Reviews
+## reviews
 | Column Name      | DataType      |Info   |
 | -------------    |:-------------:| -----:|
 | id               | Integer       | Not null, Primary Key |
