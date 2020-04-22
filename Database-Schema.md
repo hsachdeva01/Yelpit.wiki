@@ -13,7 +13,7 @@ Welcome to the Yelp- wiki!
 | created_at       | String        | Not null |
 | updated_at       | String        | Not null |
 
-1. users will have many reviews
+⋅⋅* users will have many reviews
 
 ## reviews
 | Column Name      | DataType      |Info   |
@@ -26,8 +26,8 @@ Welcome to the Yelp- wiki!
 | created_at       | String        | Not null |
 | updated_at       | String        | Not null |
 
-1. Belongs_to a user
-2. Belongs_to a business
+⋅⋅* belongs_to a user
+⋅⋅* belongs_to a business
 
 ## businesses
 
@@ -43,7 +43,7 @@ Welcome to the Yelp- wiki!
 | website          | String        | Not null |
 | price_range      | String        | Not null |
 
-1. businesses will have many reviews
+⋅⋅* businesses will have many reviews
 
 ## categories
 
