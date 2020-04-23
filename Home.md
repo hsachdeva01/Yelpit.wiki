@@ -6,3 +6,5 @@ Welcome to the Yelp- wiki!
 [Sample State](https://github.com/hsachdeva01/Yelp-/wiki/Sample-State)
 
 [Backend Routes](https://github.com/hsachdeva01/Yelpit/wiki/Backend-Routes)
+
+[Frontend Routes] (https://github.com/hsachdeva01/Yelpit/wiki/Frontend-Routes)
