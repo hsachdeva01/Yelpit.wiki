@@ -7,4 +7,4 @@ Welcome to the Yelp- wiki!
 
 [Backend Routes](https://github.com/hsachdeva01/Yelpit/wiki/Backend-Routes)
 
-[Frontend Routes] (https://github.com/hsachdeva01/Yelpit/wiki/Frontend-Routes)
+[Frontend Routes](https://github.com/hsachdeva01/Yelpit/wiki/Frontend-Routes)
