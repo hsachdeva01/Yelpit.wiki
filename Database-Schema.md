@@ -1,4 +1,4 @@
-Welcome to the Yelp- wiki!
+Welcome to the Yelpit- wiki!
 
 ## users
 | Column Name      | DataType      |Info   |
