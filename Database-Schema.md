@@ -8,7 +8,7 @@ Welcome to the Yelp- wiki!
 | last_name        | String        | Not null |
 | email            | String        | Not null, unique |
 | password_digest  | String        | Not null |
-| zip_code         | String        | Not null |
+| zip_code         | Integer       | Not null |
 | session_token    | String        | Not null, index, unique |
 | created_at       | String        | Not null |
 | updated_at       | String        | Not null |
