@@ -1,5 +1,6 @@
 Welcome to the Yelpit- wiki!
 
+## Yelpit Design Documents
 
 [Database Schema](https://github.com/hsachdeva01/Yelpit/wiki/Database-Schema)
 
@@ -8,3 +9,5 @@ Welcome to the Yelpit- wiki!
 [Backend Routes](https://github.com/hsachdeva01/Yelpit/wiki/Backend-Routes)
 
 [Frontend Routes](https://github.com/hsachdeva01/Yelpit/wiki/Frontend-Routes)
+
+[MVP List](https://github.com/hsachdeva01/Yelpit/wiki/MVP-List)
