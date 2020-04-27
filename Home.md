@@ -1,9 +1,9 @@
 Welcome to the Yelpit- wiki!
 
 
-[Database Schema](https://github.com/hsachdeva01/Yelp-/wiki/Database-Schema)
+[Database Schema](https://github.com/hsachdeva01/Yelpit/wiki/Database-Schema)
 
-[Sample State](https://github.com/hsachdeva01/Yelp-/wiki/Sample-State)
+[Sample State](https://github.com/hsachdeva01/Yelpit/wiki/Sample-State)
 
 [Backend Routes](https://github.com/hsachdeva01/Yelpit/wiki/Backend-Routes)
 
