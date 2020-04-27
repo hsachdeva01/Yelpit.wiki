@@ -1,6 +1,6 @@
 # MVP List
 
-Yelpit, a Yelp clone, is a social networking website that allows users to search and discover local businesses, and as well as leave reviews.
+Yelpit, a Yelp clone, is a social networking website that allows users to search and discover local businesses, and provide reviews.
 
 ### 1. Hosting on Heroku 
    * 0.5 day
