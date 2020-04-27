@@ -1,4 +1,4 @@
-Welcome to the Yelp- wiki!
+Welcome to the Yelpit- wiki!
 
 
 [Database Schema](https://github.com/hsachdeva01/Yelp-/wiki/Database-Schema)
