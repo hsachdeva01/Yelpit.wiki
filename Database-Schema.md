@@ -42,6 +42,8 @@ Welcome to the Yelp- wiki!
 | phone_number     | Integer       | Not null |
 | website          | String        | Not null |
 | price_range      | String        | Not null |
+| latitude         | Float         | Not null |
+| longitude        | Float         | Not null |
 
 * businesses will have many reviews
 
