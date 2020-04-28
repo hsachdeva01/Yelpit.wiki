@@ -35,7 +35,7 @@ Welcome to the Yelpit- wiki!
 | Column Name      | DataType      |Info      |
 | -------------    |:-------------:| -----:   |
 | id               | Integer       | Not null, Primary Key |
-| business_name    | String        | Not null, unique |
+| name             | String        | Not null, unique |
 | address          | String        | Not null |
 | state            | String        | Not null |
 | city             | String        | Not null |
