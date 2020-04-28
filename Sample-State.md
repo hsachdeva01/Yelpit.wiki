@@ -24,7 +24,8 @@
         city: "San Francisco:,
         zip: 94133,
         phone_number: 4157758508,
-        price_range: "$$$"
+        price_range: "$$$",
+        review_ids: [2]
       },
       2: {
         id: 2,
@@ -33,6 +34,7 @@
         state: "CA",
         city: "San Francisco:,
         zip: 94111
+        review_ids: [1]
       }
     },
     categories: {
