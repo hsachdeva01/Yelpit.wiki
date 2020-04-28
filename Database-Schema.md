@@ -6,7 +6,7 @@ Welcome to the Yelpit- wiki!
 | id               | Integer       | Not null, Primary Key |
 | first_name       | String        | Not null |
 | last_name        | String        | Not null |
-| email            | String        | Not null, unique |
+| email            | String        | Not null, index, unique |
 | password_digest  | String        | Not null |
 | zip_code         | Integer       | Not null |
 | birthday         | Date          |          |
