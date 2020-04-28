@@ -43,10 +43,12 @@ Welcome to the Yelpit- wiki!
 | phone_number     | Integer       | Not null |
 | website          | String        | Not null |
 | price_range      | String        | Not null |
+| business_hours   | String        | Not null |
 | latitude         | Float         | Not null |
 | longitude        | Float         | Not null |
 
 * businesses will have many reviews
+* has_many categories
 
 ## categories
 
@@ -54,4 +56,18 @@ Welcome to the Yelpit- wiki!
 | -------------    |:-------------:| -----:   |
 | id               | Integer       | Not null, Primary Key |
 | category_name    | String        | Not null, unique |
+
+* has_many businesses
+
+## business_categories 
+
+| Column Name      | DataType      |Info      |
+| -------------    |:-------------:| -----:   |
+| id               | Integer       | Not null, Primary Key |
+| category_id      | Integer       | Not null |
+| business_id      | Integer       | Not null |
+
+* belongs_to business
+* belongs_to category
+
 
