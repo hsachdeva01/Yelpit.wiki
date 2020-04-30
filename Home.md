@@ -1,5 +1,7 @@
 Welcome to the Yelpit- wiki!
 
+Check it out - [Yelpit Live](https://yelp-it.herokuapp.com/)
+
 ## Yelpit Design Documents
 
 [Database Schema](https://github.com/hsachdeva01/Yelpit/wiki/Database-Schema)
